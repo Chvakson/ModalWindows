@@ -1,12 +1,20 @@
 # ModalWindows
 
-Фрагмент Bootstrap-модалки авторизации (вход / регистрация) для встраивания в ASP.NET MVC-представление.
+Фрагмент Bootstrap-модалки **вход / регистрация** для ASP.NET MVC (Razor).
 
-Файл: `AutorizationModalWindow.html`.
+<!-- ![ModalWindows](docs/screenshot.png) -->
 
-- вкладки «Вход» и «Регистрация» (Bootstrap tabs)
-- jQuery AJAX на `@Url.Action("Login", "User")` и `@Url.Action("Register", "User")`
-- проверка совпадения паролей на клиенте при регистрации
+> 📷 **Скриншот:** в репо только HTML-фрагмент, без полного сайта. Откройте хост-страницу с Bootstrap, сделайте скрин модалки и сохраните как `docs/screenshot.png`, затем раскомментируйте строку выше.
+
+## Что внутри
+
+Файл: `AutorizationModalWindow.html`
+
+- вкладки «Вход» и «Регистрация»
+- jQuery AJAX → `@Url.Action("Login", "User")` / `Register`
+- проверка совпадения паролей на клиенте
 - чекбокс «Запомнить меня?»
 
-Это не самостоятельное приложение: разметка рассчитана на Razor (`@Url.Action`) и Bootstrap + jQuery на странице-хосте.
+## Важно
+
+Это **не** самостоятельное приложение: нужны Bootstrap, jQuery и Razor-хост с экшенами `UserController`.
